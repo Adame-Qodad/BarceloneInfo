@@ -1,6 +1,32 @@
 {
-  "lastUpdated": "2026-12-04T07:39:04.393Z",
+  "lastUpdated": "2026-12-04T20:33:43.473Z",
   "articles": [
+    {
+      "title": "Vitor Roque: \"Xavi nunca hablaba conmigo, solo me daba los buenos días\"",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/04/vitor-roque-xavi-nunca-hablaba-me-daba-buenos-dias.html",
+      "excerpt": "Explica que le dijo a Flick, entre lágrimas, que no podía seguir ni un día más en el Barça",
+      "date": "2026-12-04T14:58:26.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/04/6b12d1b680725.jpeg",
+      "slug": "vitor-roque-xavi-nunca-hablaba-conmigo-solo-me-daba-los-gwqczz",
+      "topic": "equipe",
+      "titleFr": "Vitor Roque : « Xavi ne me parlait jamais, il me disait seulement bonjour »",
+      "summaryFr": "Il explique qu’il a dit à Flick, en larmes, qu’il ne pouvait pas rester un jour de plus au Barça."
+    },
+    {
+      "title": "Rueda de prensa de Flick, en directo | Última hora del partido del Barça vs Celta de la jornada 15 de LaLiga",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/04/6b115dc75660fba9dd7a083a.html",
+      "excerpt": "El conjunto culé llega al cruce en el Spotify Camp Nou en un excelente momento y reforzado en el liderato",
+      "date": "2026-12-04T11:32:32.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/04/vq5ltVge_y0.jpeg",
+      "slug": "rueda-de-prensa-de-flick-en-directo-ultima-hora-del-par-o9zqjg",
+      "topic": "equipe",
+      "titleFr": "Conférence de presse de Flick, en direct | Dernières informations sur le match Barça-Celta de la 15e journée de LaLiga",
+      "summaryFr": "L’équipe barcelonaise arrive au croisement au Spotify Camp Nou dans une excellente forme et renforcée en tête du classement"
+    },
     {
       "title": "Xavi: \"Mi mayor reconocimiento es cuando la gente me da las gracias\"",
       "link": "https://www.marca.com/futbol/barcelona/2026/12/03/xavi-mi-mayor-reconocimiento-gente-me-da-gracias.html",
@@ -11,8 +37,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/03/6b118dc4617a2.jpeg",
       "slug": "xavi-mi-mayor-reconocimiento-es-cuando-la-gente-me-da-l-c41za4",
       "topic": "equipe",
-      "titleFr": "Xavi: \"Mi mayor reconocimiento es cuando la gente me da las gracias\"",
-      "summaryFr": "Por haber hecho debutar a Lamine Yamal cuando era técnico del Barça"
+      "titleFr": "Xavi : « Ma plus grande récompense, c’est quand les gens me disent merci »",
+      "summaryFr": "Pour avoir fait débuter Lamine Yamal lorsqu’il était entraîneur du Barça"
     },
     {
       "title": "El gol de cada partido",
@@ -24,8 +50,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/03/6b10a5a17f83b.jpeg",
       "slug": "el-gol-de-cada-partido-29phfr",
       "topic": "equipe",
-      "titleFr": "El gol de cada partido",
-      "summaryFr": "El Barça ya suma siete partidos seguidos en Liga encajando al menos un gol"
+      "titleFr": "Le but de chaque match",
+      "summaryFr": "Le Barça a déjà disputé sept matchs consécutifs en Liga en encaissant au moins un but"
     },
     {
       "title": "Las razones de un líder",
@@ -37,7 +63,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/03/6b10ad2e68723.jpeg",
       "slug": "las-razones-de-un-lider-h0a5ci",
       "topic": "equipe",
-      "titleFr": "Las razones de un líder",
+      "titleFr": "Les raisons d’un leader",
       "summaryFr": "Un Barça intratable se marcha de sus perseguidores"
     },
     {
@@ -50,8 +76,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/11/26/6b07bbdb706ac.jpeg",
       "slug": "compra-tus-entradas-para-ver-el-fc-barcelona-vs-celta-d-ua6csg",
       "topic": "equipe",
-      "titleFr": "Compra tus entradas para ver el FC Barcelona vs Celta de Vigo",
-      "summaryFr": "MARCA Entradas te ofrece la posibilidad de ver en directo el encuentro"
+      "titleFr": "Achetez vos billets pour assister au match FC Barcelone - Celta de Vigo",
+      "summaryFr": "MARCA Entradas vous offre la possibilité de regarder le match en direct"
     },
     {
       "title": "Barça-Atlético: Morbo... y 'media' Liga",
@@ -64,20 +90,7 @@
       "slug": "barca-atletico-morbo-y-media-liga-1qpr8e",
       "topic": "equipe",
       "titleFr": "Barça-Atlético: Morbo... y 'media' Liga",
-      "summaryFr": "La presencia del deseado Julián marca un Barça-Atleti donde los de Flick pueden dar un golpe en la mesa y los de Simeone, presentar su candidatura"
-    },
-    {
-      "title": "El exjefe de los servicios jurídicos del Barça denuncia una persecución y mentiras de los Mossos en el caso Barçagate",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/01/exjefe-servicios-juridicos-barca-denuncia-persecucion-mentiras-mossos-caso-barcagate.html",
-      "excerpt": "Román Gómez Ponti declara ante la jueza instructora",
-      "date": "2026-12-01T16:45:15.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/01/6b0ef8ddbf502.jpeg",
-      "slug": "el-exjefe-de-los-servicios-juridicos-del-barca-denuncia-dj2ntp",
-      "topic": "equipe",
-      "titleFr": "El exjefe de los servicios jurídicos del Barça denuncia una persecución y mentiras de los Mossos en el caso Barçagate",
-      "summaryFr": "Román Gómez Ponti declara ante la jueza instructora"
+      "summaryFr": "La présence du très convoité Julián marque un Barça-Atlético où les hommes de Flick peuvent frapper un grand coup et ceux de Simeone présenter leur candidature"
     },
     {
       "title": "Giuliano, una pesadilla para el estilo Flick",
@@ -89,8 +102,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/01/6b0e9abd4d840.jpeg",
       "slug": "giuliano-una-pesadilla-para-el-estilo-flick-38al7k",
       "topic": "equipe",
-      "titleFr": "Giuliano, una pesadilla para el estilo Flick",
-      "summaryFr": "Ha marcado dos goles, ha asistido y ha provocado una roja en sus últimos duelos ante el Barça"
+      "titleFr": "Giuliano, un cauchemar pour le style Flick",
+      "summaryFr": "Il a marqué deux buts, a délivré une passe décisive et a provoqué un carton rouge lors de ses derniers matchs contre le Barça."
     },
     {
       "title": "Alineación confirmada del Barça en el partido contra el Atlético de Madrid: Rodri y Koundé, titulares",
@@ -102,34 +115,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/01/6b0ecf6380a3d.jpeg",
       "slug": "alineacion-confirmada-del-barca-en-el-partido-contra-el-kxatsr",
       "topic": "equipe",
-      "titleFr": "Alineación confirmada del Barça en el partido contra el Atlético de Madrid: Rodri y Koundé, titulares",
-      "summaryFr": "Flick no hace rotaciones"
-    },
-    {
-      "title": "El Barça confirma la lesión de De Jong",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/01/barca-confirma-lesion-jong.html",
-      "excerpt": "El neerlandés sufre una dolencia en el gemelo interno de la pierna izquierda",
-      "date": "2026-12-01T11:45:55.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/01/6b0eb163e7e63.jpeg",
-      "slug": "el-barca-confirma-la-lesion-de-de-jong-2b3n4i",
-      "topic": "equipe",
-      "titleFr": "El Barça confirma la lesión de De Jong",
-      "summaryFr": "El neerlandés sufre una dolencia en el gemelo interno de la pierna izquierda"
-    },
-    {
-      "title": "Rueda de prensa de Flick, en directo | Última hora del partido del Barça vs Atlético de Madrid de LaLiga",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/01/6b0dae41020dbf8b218885f4.html",
-      "excerpt": "El encuentro de este martes corresponde a la jornada 23, que se adelanta como consecuencia de la disputa de la Supercopa de España en febrero",
-      "date": "2026-12-01T11:35:19.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/01/zJvjE7SrXIk.jpeg",
-      "slug": "rueda-de-prensa-de-flick-en-directo-ultima-hora-del-par-g6ldps",
-      "topic": "equipe",
-      "titleFr": "Rueda de prensa de Flick, en directo | Última hora del partido del Barça vs Atlético de Madrid de LaLiga",
-      "summaryFr": "El encuentro de este martes corresponde a la jornada 23, que se adelanta como consecuencia de la disputa de la Supercopa de España en febrero"
+      "titleFr": "Composition confirmée du Barça pour le match contre l’Atlético de Madrid : Rodri et Koundé titulaires",
+      "summaryFr": "Flick n’effectue pas de rotations"
     },
     {
       "title": "Frimpong ouvert à un transfert vers le FC Barcelon… | Yalla Shoot - YSscores",
@@ -195,32 +182,6 @@
       "topic": "mercato",
       "titleFr": "Mercato : le Barça sur le point de boucler l'arrivée de Baza - Blaugranas.fr",
       "summaryFr": "Mercato : le Barça sur le point de boucler l'arrivée de Baza Blaugranas.fr"
-    },
-    {
-      "title": "Mercato : Hansi Flick laisse entendre que le Barça ne recrutera pas d'attaquant si Julian Alvarez ne signe pas - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQThwQjVHT19zNEFIMXFsb1Y0ZlM2SFY3TXMtVWFJYTk1UHhrZlFCLVVwRm1YNGplcEtteXBBZXRXX2w0UG1kdl9UbmFwckJneTlkd2JwU2pLUHhOMTBOcm9iNVhyXzVrR3ZGZllreEt6b1FhM0I4VEg3cGVUYW1WdW15RlJVTm5sdTFEYW4tNXhlWGp6U0l0dTVTM0FhakxjUVdhV005Zi1xdm1pdnh4Nm5NZi1uZEg0Yy1NS25iMmtzUWNGTWluWkM2bVFCU2haLVpSeUoxYnNMRWVQdVZYbjc0QWhTaVRWa3FCSHlKVkw?oc=5",
-      "excerpt": "Mercato : Hansi Flick laisse entendre que le Barça ne recrutera pas d'attaquant si Julian Alvarez ne signe pas L'Équipe",
-      "date": "2026-08-26T07:00:00.000Z",
-      "source": "Google News Mercato",
-      "category": "mercato",
-      "image": null,
-      "slug": "mercato-hansi-flick-laisse-entendre-que-le-barca-ne-rec-k1nodi",
-      "topic": "mercato",
-      "titleFr": "Mercato : Hansi Flick laisse entendre que le Barça ne recrutera pas d'attaquant si Julian Alvarez ne signe pas - L'Équipe",
-      "summaryFr": "Mercato : Hansi Flick laisse entendre que le Barça ne recrutera pas d'attaquant si Julian Alvarez ne signe pas L'Équipe"
-    },
-    {
-      "title": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbU9yaUVMX3hfU21pMlpGQkxleDhDNDJHTXJiS2p6Z0RycDlTV1pmTkExcVNFemNQekE0N2Etbms3OXE4b3NfVVFzbmJuaXh2ZVlHUnlyeVVFbmYxNS1yb1hDVDZHM3ZYNU1ta0xhX0MxZFR1R0o0WldoRkNicjVvRVhwTW52NXdvaHYzQ0xEd0pJa0Y4aTRNcmo5OXRUREZlQnF4eDZhRW5ORHZ6Rm5fcEo1RWp0NVpmdkdhbnlzRmFnYWIyM2Vnb3JHTDUzblJHbnlVd2ZyN3VYY0E0LVVQRXNZdjFYWlBWUmE2ZkttLWV2dGZBdmJ6MEpKb3NPbzBkc0l0TQ?oc=5",
-      "excerpt": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça L'Équipe",
-      "date": "2026-08-08T07:00:00.000Z",
-      "source": "Google News Mercato",
-      "category": "mercato",
-      "image": null,
-      "slug": "mercato-ferran-torres-s-est-mis-d-accord-avec-le-psg-po-gtpc1p",
-      "topic": "mercato",
-      "titleFr": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça - L'Équipe",
-      "summaryFr": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça L'Équipe"
     },
     {
       "title": "Le journal du mercato : première offre du Barça pour Rodri, un Marseillais très proche de Manchester City et Monaco tente un gros coup - Le Figaro",
@@ -297,8 +258,8 @@
       "image": null,
       "slug": "mercato-barca-casado-utilise-en-monnaie-d-echange-pour--8nkzav",
       "topic": "mercato",
-      "titleFr": "Mercato Barça : Casado utilisé en monnaie d’échange pour débloquer le transfert d’un joueur de la Coupe du monde 2026 ? - TOP Mercato",
-      "summaryFr": "Mercato Barça : Casado utilisé en monnaie d’échange pour débloquer le transfert d’un joueur de la Coupe du monde 2026 ? TOP Mercato"
+      "titleFr": "Mercato Barça : Casado utilisé comme monnaie d’échange pour débloquer le transfert d’un joueur de la Coupe du monde 2026 ? - TOP Mercato",
+      "summaryFr": "Mercato Barça : Casado utilisé comme monnaie d’échange pour débloquer le transfert d’un joueur de la Coupe du monde 2026 ? TOP Mercato"
     },
     {
       "title": "Mercato FC Barcelone. Le jeune Hamza Abdelkarim définitivement transféré au Barça - Ouest-France",
@@ -375,8 +336,8 @@
       "image": null,
       "slug": "mercato-barca-qui-est-ruud-nijstad-symbole-de-la-nouvel-wa21rq",
       "topic": "mercato",
-      "titleFr": "Mercato Barca : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement de Barcelone ? - TOP Mercato",
-      "summaryFr": "Mercato Barca : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement de Barcelone ? TOP Mercato"
+      "titleFr": "Mercato Barça : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement de Barcelone ? - TOP Mercato",
+      "summaryFr": "Mercato du Barça : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement de Barcelone ? TOP Mercato"
     },
     {
       "title": "Mercato – La stratégie du Barça pour faire éclore son “nouveau Busquets” - TOP Mercato",
@@ -388,8 +349,8 @@
       "image": null,
       "slug": "mercato-la-strategie-du-barca-pour-faire-eclore-son-nou-6monfb",
       "topic": "mercato",
-      "titleFr": "Mercato – La stratégie du Barça pour faire éclore son “nouveau Busquets” - TOP Mercato",
-      "summaryFr": "Mercato – La stratégie du Barça pour faire éclore son “nouveau Busquets” TOP Mercato"
+      "titleFr": "Mercato – La stratégie du Barça pour faire éclore son « nouveau Busquets » - TOP Mercato",
+      "summaryFr": "Mercato – La stratégie du Barça pour faire éclore son « nouveau Busquets » TOP Mercato"
     },
     {
       "title": "Mercato Barça : déjà un accord pour l’arrivée d’une pépite contre 25 M€ - TOP Mercato",
@@ -414,8 +375,8 @@
       "image": null,
       "slug": "seven-la-masia-graduates-make-fc-barcelona-first-team-d-njb2iz",
       "topic": "equipe",
-      "titleFr": "Seven La Masia graduates make FC Barcelona first team debuts - Site officiel du FC Barcelone",
-      "summaryFr": "Seven La Masia graduates make FC Barcelona first team debuts Site officiel du FC Barcelone"
+      "titleFr": "Sept jeunes de La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
+      "summaryFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
     },
     {
       "title": "Quique Setién's presentation as the new coach of FC Barcelona, as it happened - Site officiel du FC Barcelone",
