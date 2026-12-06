@@ -1,6 +1,19 @@
 {
-  "lastUpdated": "2026-12-06T06:49:09.015Z",
+  "lastUpdated": "2026-12-06T20:10:17.389Z",
   "articles": [
+    {
+      "title": "El Barça se irá de vacaciones como líder de LaLiga",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/06/barca-ira-vacaciones-lider-laliga.html",
+      "excerpt": "Aventaja en ocho puntos al Real Madrid cuando solamente quedan seis por disputar",
+      "date": "2026-12-06T17:34:49.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/06/6b159b65afc80.jpeg",
+      "slug": "el-barca-se-ira-de-vacaciones-como-lider-de-laliga-1i6nhl",
+      "topic": "equipe",
+      "titleFr": "Le Barça partira en vacances en tant que leader de la Liga",
+      "summaryFr": "Il devance le Real Madrid de huit points alors qu’il ne reste plus que six points à disputer"
+    },
     {
       "title": "Gol de Raphinha (4-0) en el FC Barcelona 4-1 Celta",
       "link": "https://www.marca.com/futbol/primera-division/2026/12/05/gol-raphinha-4-0-fc-barcelona-4-1-celta-video.html",
@@ -51,7 +64,7 @@
       "slug": "el-barca-sigue-a-lo-suyo-chk0ey",
       "topic": "equipe",
       "titleFr": "Le Barça continue sur sa lancée",
-      "summaryFr": "Les joueurs de Flick ne cèdent pas leur place de leader et ont facilement battu un Celta en chute libre. Pedri et Raphinha, qui a inscrit un doublé, n’ont joué qu’une demi-heure. Adeyemi, le remplaçant de Lamine, a été le meilleur."
+      "summaryFr": "Les hommes de Flick ne cèdent pas leur place de leader et ont facilement battu un Celta en chute libre. Pedri et Raphinha, qui a inscrit un doublé, n’ont joué qu’une demi-heure. Adeyemi, le remplaçant de Lamine, a été le meilleur."
     },
     {
       "title": "Lista del Barça vs el Celta: vuelven Fermín y Bisiwu y Lamine y Christensen, bajas",
@@ -63,8 +76,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/04/6b128ec2a9c5c.jpeg",
       "slug": "lista-del-barca-vs-el-celta-vuelven-fermin-y-bisiwu-y-l-eyet4a",
       "topic": "equipe",
-      "titleFr": "Liste du Barça vs Celta : Fermín et Bisiwu de retour, Lamine et Christensen absents",
-      "summaryFr": "Flick continue d’avoir des absences notables dans sa convocation"
+      "titleFr": "Liste du Barça pour le match contre le Celta : Fermín et Bisiwu de retour, Lamine et Christensen absents",
+      "summaryFr": "Flick continue d’afficher des absences notables dans sa convocation"
     },
     {
       "title": "Reaparece Ronaldiong, ex del Barça: \"El día que me fui de La Masia es de los momentos más duros de mi vida\"",
@@ -76,7 +89,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/05/6b13c0e19ce14.jpeg",
       "slug": "reaparece-ronaldiong-ex-del-barca-el-dia-que-me-fui-de--txi6nm",
       "topic": "equipe",
-      "titleFr": "Ronaldinho, ancien joueur du Barça, revient : « Le jour où j’ai quitté La Masia est l’un des moments les plus difficiles de ma vie »",
+      "titleFr": "Ronaldinho, ancien joueur du Barça, refait surface : « Le jour où j'ai quitté La Masia est l'un des moments les plus difficiles de ma vie »",
       "summaryFr": "L’ancien attaquant de La Masia se souvient, dans SPORT, dans une interview de Jaume Marcet, de la comparaison avec Ronaldo Nazario, de ses années d’école avec Messi et du jour où il a quitté le Barça."
     },
     {
@@ -90,7 +103,7 @@
       "slug": "es-imposible-competir-ante-el-110-150-del-barca-xt6g8o",
       "topic": "equipe",
       "titleFr": "Il est impossible de rivaliser avec le 110-150 du Barça",
-      "summaryFr": "Ni l’Atlético ni personne d’autre ne peut égaler la progression en points et en buts de l’équipe de Flick"
+      "summaryFr": "Ni l’Atlético ni personne d’autre ne peut atteindre la progression en termes de points et de buts de l’équipe de Flick"
     },
     {
       "title": "Vitor Roque: \"Xavi nunca hablaba conmigo, solo me daba los buenos días\"",
@@ -115,7 +128,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/04/vq5ltVge_y0.jpeg",
       "slug": "rueda-de-prensa-de-flick-en-directo-ultima-hora-del-par-o9zqjg",
       "topic": "equipe",
-      "titleFr": "Conférence de presse de Flick, en direct | Dernières informations sur le match Barça-Celta de la 15e journée de LaLiga",
+      "titleFr": "Conférence de presse de Flick, en direct | Dernières informations sur le match Barça - Celta de la 15e journée de LaLiga",
       "summaryFr": "L’équipe barcelonaise arrive au croisement au Spotify Camp Nou dans une excellente forme et renforcée en tête du classement"
     },
     {
@@ -128,34 +141,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/03/6b118dc4617a2.jpeg",
       "slug": "xavi-mi-mayor-reconocimiento-es-cuando-la-gente-me-da-l-c41za4",
       "topic": "equipe",
-      "titleFr": "Xavi : « Ma plus grande récompense, c’est quand les gens me disent merci »",
+      "titleFr": "Xavi : « Ma plus grande reconnaissance, c’est quand les gens me disent merci »",
       "summaryFr": "Pour avoir fait débuter Lamine Yamal lorsqu’il était entraîneur du Barça"
-    },
-    {
-      "title": "El gol de cada partido",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/03/gol-partido.html",
-      "excerpt": "El Barça ya suma siete partidos seguidos en Liga encajando al menos un gol",
-      "date": "2026-12-03T05:22:59.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/03/6b10a5a17f83b.jpeg",
-      "slug": "el-gol-de-cada-partido-29phfr",
-      "topic": "equipe",
-      "titleFr": "Le but de chaque match",
-      "summaryFr": "Le Barça a déjà disputé sept matchs consécutifs en Liga en encaissant au moins un but"
-    },
-    {
-      "title": "Las razones de un líder",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/03/razones-lider.html",
-      "excerpt": "Un Barça intratable se marcha de sus perseguidores",
-      "date": "2026-12-03T05:16:29.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/03/6b10ad2e68723.jpeg",
-      "slug": "las-razones-de-un-lider-h0a5ci",
-      "topic": "equipe",
-      "titleFr": "Les raisons d’un leader",
-      "summaryFr": "Un Barça intratable se marcha de sus perseguidores"
     },
     {
       "title": "Diablotins : le jeune Jesse Bisiwu, heureux de son transfert au Barça, ne ferme pas la porte au Ghana - RTBF",
@@ -182,6 +169,19 @@
       "topic": "mercato",
       "titleFr": "Le Barça va-t-il regretter son copieux mercato à 175 M€ ? - TOP Mercato",
       "summaryFr": "Le Barça va-t-il regretter son copieux mercato à 175 M€ ? TOP Mercato"
+    },
+    {
+      "title": "Barça : quatre talents issus de la Masia transférés dans les dernières heures du mercato - TOP Mercato",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbGgxUk53UmpOS05KOFFGTW80MUh4QjBBQTBpcGhjOUF4Z0dXUnp5elR0SVJ0TkNjekV3X3NROHdoZ0tIaE1MT0E1emZwZjJOSlF3eXRzeldIRzFKRXFxQnJLZTY1cC1kckUtVjQ0ODA2QkcxeFVVTXo2a0lnMDNtc2NNQUtRcEgzSENmcFhQVjR0T0VwRnB3bkxqQ0FySXpIT2MzYmI5LXlGMlM0UWtUejJSU1g4Xzd6TUFyRUItdw?oc=5",
+      "excerpt": "Barça : quatre talents issus de la Masia transférés dans les dernières heures du mercato TOP Mercato",
+      "date": "2026-09-02T07:00:00.000Z",
+      "source": "Google News Mercato",
+      "category": "mercato",
+      "image": null,
+      "slug": "barca-quatre-talents-issus-de-la-masia-transferes-dans--7byk98",
+      "topic": "mercato",
+      "titleFr": "Barça : quatre talents issus de la Masia transférés dans les dernières heures du mercato - TOP Mercato",
+      "summaryFr": "Barça : quatre talents issus de la Masia transférés dans les dernières heures du mercato TOP Mercato"
     },
     {
       "title": "Mercato FC Barcelone. Gabriel Jesus rejoint officiellement le Barça contre un montant de 11 millions d’euros - Ouest-France",
@@ -223,19 +223,6 @@
       "summaryFr": "José Mourinho après le transfert de Rodri au Barça : «Le Real Madrid ne peut pas se permettre d'avoir des joueurs qui hésitent» L'Équipe"
     },
     {
-      "title": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbU9yaUVMX3hfU21pMlpGQkxleDhDNDJHTXJiS2p6Z0RycDlTV1pmTkExcVNFemNQekE0N2Etbms3OXE4b3NfVVFzbmJuaXh2ZVlHUnlyeVVFbmYxNS1yb1hDVDZHM3ZYNU1ta0xhX0MxZFR1R0o0WldoRkNicjVvRVhwTW52NXdvaHYzQ0xEd0pJa0Y4aTRNcmo5OXRUREZlQnF4eDZhRW5ORHZ6Rm5fcEo1RWp0NVpmdkdhbnlzRmFnYWIyM2Vnb3JHTDUzblJHbnlVd2ZyN3VYY0E0LVVQRXNZdjFYWlBWUmE2ZkttLWV2dGZBdmJ6MEpKb3NPbzBkc0l0TQ?oc=5",
-      "excerpt": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça L'Équipe",
-      "date": "2026-08-08T07:00:00.000Z",
-      "source": "Google News Mercato",
-      "category": "mercato",
-      "image": null,
-      "slug": "mercato-ferran-torres-s-est-mis-d-accord-avec-le-psg-po-gtpc1p",
-      "topic": "mercato",
-      "titleFr": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça - L'Équipe",
-      "summaryFr": "Mercato : Ferran Torres s'est mis d'accord avec le PSG pour un contrat de 5 ans, négociations en cours entre Paris et le Barça L'Équipe"
-    },
-    {
       "title": "Le journal du mercato : première offre du Barça pour Rodri, un Marseillais très proche de Manchester City et Monaco tente un gros coup - Le Figaro",
       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMWYtZDlDNTlPeGI4RU9HSkNaX2gxV1cwcG1jdlJmaWtGRlo1RnhNdFZqMlZNM3VVSnZqazNLMV9nQzh2cXZzbGRKYW1UMlNDTEJYb0w0V2ZkdGgxZjJ4SzRWZzZXRnlWWGtWWUdzX0c1WlZMUm42V1hVQkpqZWtXWGJGQlJJdWtNRUpUZmY2TDg3OV9ka2dzc3F1bGVsR3hFX0wyTGw3UC1kNG9PazExdlJkNWdSWGdqOWpPLS1CYVJEaEJBdXJkMmYwRDhzRHZiWE56dzBsanFCVjVGYjJNRHQ0MmRoQV9BUkJ6bGRNY20ydTBlWGI2QXZUMHZtVmltNk1DSUpZQzBKaTd3T3Ftcms4Y01ScXJ4eUFWZlgzUU4yWnlXZWlUZ2cwSQ?oc=5",
       "excerpt": "Le journal du mercato : première offre du Barça pour Rodri, un Marseillais très proche de Manchester City et Monaco tente un gros coup Le Figaro",
@@ -273,19 +260,6 @@
       "topic": "mercato",
       "titleFr": "Mercato Barça : “mon souhait, c’est…”, le très courtisé Marc Bernal prend position sur son avenir - TOP Mercato",
       "summaryFr": "Mercato Barça : “mon souhait, c’est…”, le très courtisé Marc Bernal prend position sur son avenir TOP Mercato"
-    },
-    {
-      "title": "Mercato : le Barça veut attirer Éli Junior Kroupi en plan B du dossier Julian Alvarez - L'Équipe",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPamRUUVdwck9YbkhUWEFqNmkxLVJMczFoOFlydUhueDRFcnFLU2QtNEZfY3pwRUE5M29IWG9xbkhZYUMxS3g3QXFxdW44STRWSGR0aFBudlliV29nZUh5ZkpLTHFGMUtIcUEtQ1FGZW8xX0JNZ085aU96Y1lkeDRBUURhY0kwWlhJRk5oUUFTaEJ1czVsd1hJaXV4di13YjFYYnR2d1ZneEFsNm00dmM2NF9BNUMtcGh4OXFieWhyVm00WmdyTHBPcVBiWVZMc2c?oc=5",
-      "excerpt": "Mercato : le Barça veut attirer Éli Junior Kroupi en plan B du dossier Julian Alvarez L'Équipe",
-      "date": "2026-07-28T07:00:00.000Z",
-      "source": "Google News Mercato",
-      "category": "mercato",
-      "image": null,
-      "slug": "mercato-le-barca-veut-attirer-eli-junior-kroupi-en-plan-w8rf5o",
-      "topic": "mercato",
-      "titleFr": "Mercato : le Barça veut attirer Éli Junior Kroupi en plan B du dossier Julian Alvarez - L'Équipe",
-      "summaryFr": "Mercato : le Barça veut attirer Éli Junior Kroupi en plan B du dossier Julian Alvarez L'Équipe"
     },
     {
       "title": "Mercato Barça : départs, arrivées, rumeurs… Tous les transferts de l’été 2026 - TOP Mercato",
@@ -389,7 +363,7 @@
       "slug": "mercato-barca-qui-est-ruud-nijstad-symbole-de-la-nouvel-wa21rq",
       "topic": "mercato",
       "titleFr": "Mercato Barça : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement de Barcelone ? - TOP Mercato",
-      "summaryFr": "Mercato Barça : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement du Barça ? TOP Mercato"
+      "summaryFr": "Mercato du Barça : qui est Ruud Nijstad, symbole de la nouvelle stratégie de recrutement de Barcelone ? TOP Mercato"
     },
     {
       "title": "Mercato – La stratégie du Barça pour faire éclore son “nouveau Busquets” - TOP Mercato",
@@ -453,7 +427,7 @@
       "image": null,
       "slug": "seven-la-masia-graduates-make-fc-barcelona-first-team-d-njb2iz",
       "topic": "equipe",
-      "titleFr": "Sept joueurs formés à La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
+      "titleFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
       "summaryFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
     },
     {
@@ -510,13 +484,13 @@
     },
     {
       "title": "FC Barcelona's first team hold a minute's silence in memory of the victims of the Barcelona attack - Site officiel du FC Barcelone",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYlZwRlRvejI5dFFfbkFfcVhZSWs1aGVyeENGRzNlZDNra2lQa0ZaakdFSmd5M2lna1kyOUNpSTduYkJaaS16dmJEYVZmeVZTV3BrWUpNSEZGVkNXalI1WF9fSk5faDEtMDFtOUxTOUlvemtPankyRktaUWwtbEJ5UXFKd3BmZ05BRnY1d1R0RUhKOEJuRFdHYTliWlExSWRqUWRsUkx5ZVZmQjZENGRJejJNRU5VU3JWQ2NaREI3ZnYwMjRmU1lJc2hHSGwwWnRPd2w1cklrcW1wR25WRzdZb29lbUpibnhxRmx0OWFvZXFDV3c5dXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOdEM3WGdLdDVORHVZSHQ0Rk5lZzEyWk5mejZ2RmhMaHlfRzFDSE9HNkcyNU5ENVh0aFFsU3IyZWE5dVc5dUE5N1pScUZCQmYtRGV1ZkVOU2pqaTd5NDVHdjJ2UXF2MkJjSlFHQkRvdUpjSTJyZVFGUk1iejA0TEh6RTlfdFRLZmxiU2NCcml2bkdFZkdHaDNHbU1wRnFGYVMxTGk4VDVzVGw3X25rbXVKR2FKeU0xQy1GalRrX1NBQWNBWnBYcHYzWVFPODRrYThlbENoOW5rVW5WWU56Z3Nza29PQTE0ajk0Rmw5WVcxVDFnZF9TZUdTWEFRTW0ycHVfT3BmQWNXWmlWRDZEckd5bg?oc=5",
       "excerpt": "FC Barcelona's first team hold a minute's silence in memory of the victims of the Barcelona attack Site officiel du FC Barcelone",
       "date": "2017-08-18T07:00:00.000Z",
       "source": "Google News",
       "category": "equipe",
       "image": null,
-      "slug": "fc-barcelona-s-first-team-hold-a-minute-s-silence-in-me-z78ue3",
+      "slug": "fc-barcelona-s-first-team-hold-a-minute-s-silence-in-me-wbxlr",
       "topic": "equipe",
       "titleFr": "FC Barcelona's first team hold a minute's silence in memory of the victims of the Barcelona attack - Site officiel du FC Barcelone",
       "summaryFr": "FC Barcelona's first team hold a minute's silence in memory of the victims of the Barcelona attack Site officiel du FC Barcelone"
