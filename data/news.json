@@ -1,6 +1,19 @@
 {
-  "lastUpdated": "2026-12-18T04:46:39.385Z",
+  "lastUpdated": "2026-12-18T12:19:34.142Z",
   "articles": [
+    {
+      "title": "Rueda de prensa de Flick, en directo | Última hora del partido entre el Barça y la Real Sociedad de LaLiga",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/18/6b23ee6706320bee02e2db28.html",
+      "excerpt": "Los culés despiden el 2026 en el Spotify Camp Nou contra el conjunto vasco",
+      "date": "2026-12-18T11:31:09.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/17975170767768.jpeg",
+      "slug": "rueda-de-prensa-de-flick-en-directo-ultima-hora-del-par-ensgul",
+      "topic": "equipe",
+      "titleFr": "Conférence de presse de Flick, en direct | Dernières informations sur le match entre le Barça et la Real Sociedad en LaLiga",
+      "summaryFr": "Les supporters du Barça disent adieu à 2026 au Spotify Camp Nou contre l’équipe basque"
+    },
     {
       "title": "El Barça invita a Puigdemont",
       "link": "https://www.marca.com/futbol/barcelona/2026/12/17/barca-invita-puigdemont.html",
@@ -25,7 +38,7 @@
       "slug": "el-barca-de-flick-va-a-por-todas-1kfiun",
       "topic": "equipe",
       "titleFr": "Le Barça de Flick y va à fond",
-      "summaryFr": "Il se distingue dans les trois compétitions auxquelles il a déjà participé : il veut remporter tous les titres."
+      "summaryFr": "Il excelle dans les trois compétitions auxquelles il a déjà participé : il veut remporter tous les titres."
     },
     {
       "title": "Pau Cubarsí: \"Haaland no nos hace falta, pero es top y los jugadores top deben estar en el Barça\"",
@@ -63,7 +76,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/15/6b21c206e004e.jpeg",
       "slug": "balde-deja-la-puerta-abierta-a-una-salida-en-invierno-l-buwijj",
       "topic": "equipe",
-      "titleFr": "Balde laisse la porte ouverte à un départ cet hiver : « Ce qui doit arriver arrivera »",
+      "titleFr": "Balde laisse la porte ouverte à un départ en hiver : « Ce qui doit arriver arrivera »",
       "summaryFr": "Le latéral pourrait quitter le Barça lors du prochain mercato"
     },
     {
@@ -89,8 +102,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/15/6b21b9ae88b0e.jpeg",
       "slug": "otra-perla-del-barca-que-debuta-con-flick-orian-goren-s-yr6p3b",
       "topic": "equipe",
-      "titleFr": "Une autre perle du Barça fait ses débuts sous Flick : Orian Goren fait ses débuts en Coupe",
-      "summaryFr": "Le média israélien était déjà un incontournable lors des dernières éditions."
+      "titleFr": "Une autre perle du Barça qui fait ses débuts avec Flick : Orian Goren fait ses débuts en Coupe",
+      "summaryFr": "Le média israélien était déjà un incontournable lors des dernières convocations"
     },
     {
       "title": "El autobús del Barça es apedreado",
@@ -103,7 +116,7 @@
       "slug": "el-autobus-del-barca-es-apedreado-drrujn",
       "topic": "equipe",
       "titleFr": "Le bus du Barça est lapidé",
-      "summaryFr": "Se termine avec plusieurs vitres cassées"
+      "summaryFr": "Il se retrouve avec plusieurs vitres cassées"
     },
     {
       "title": "El Barça supera en ingresos audiovisuales al Madrid",
@@ -128,8 +141,8 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/13/6b1eb66c3491a.jpeg",
       "slug": "convocatoria-del-barcelona-vs-zaragoza-flick-repite-lis-322rnu",
       "topic": "equipe",
-      "titleFr": "Convocation pour le match Barcelone - Saragosse : Flick reconduit la même liste",
-      "summaryFr": "Le Barça ne récupère aucun blessé"
+      "titleFr": "Convocation pour le match Barcelone vs Saragosse : Flick reconduit la même liste",
+      "summaryFr": "Le Barça ne récupère aucun joueur blessé"
     },
     {
       "title": "Incidente intestinal en el Barcelona con denuncias cruzadas: \"¡Buah! ¿Quién se ha cagado?\"",
@@ -141,7 +154,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/15/6b20d47376e2e.jpeg",
       "slug": "incidente-intestinal-en-el-barcelona-con-denuncias-cruz-153utb",
       "topic": "equipe",
-      "titleFr": "Incident intestinal à Barcelone avec des accusations croisées : « Beurk ! Qui s'est fait dessus ? »",
+      "titleFr": "Incident intestinal à Barcelone avec des accusations croisées : « Beurk ! Qui s'est chié dessus ? »",
       "summaryFr": "L’image surréaliste dans le tunnel du Barça capturée par les caméras de DAZN"
     },
     {
@@ -182,32 +195,6 @@
       "topic": "equipe",
       "titleFr": "Flick met en garde avant de se rendre à Saragosse : « Ils ont battu le Barça de Ronaldinho et de Messi… »",
       "summaryFr": ""
-    },
-    {
-      "title": "Rueda de prensa de Hansi Flick, en directo | Última hora del partido entre el Zaragoza y el Barça de los dieciseisavos de Copa",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/14/6b1fcb7306320bee02ba589c.html",
-      "excerpt": "El técnico analiza el cruce contra los aragoneses",
-      "date": "2026-12-14T11:56:40.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/14/17972459045698.jpeg",
-      "slug": "rueda-de-prensa-de-hansi-flick-en-directo-ultima-hora-d-e6uosg",
-      "topic": "equipe",
-      "titleFr": "Conférence de presse de Hansi Flick, en direct | Dernières informations sur le match entre Saragosse et le Barça en seizièmes de finale de la Coupe",
-      "summaryFr": "L’entraîneur analyse le match contre les Aragonais"
-    },
-    {
-      "title": "Flick planea cambios pero no una revolución en el estreno del Barça en la Copa",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/14/flick-planea-cambios-revolucion-estreno-barca-copa.html",
-      "excerpt": "Dará minutos a los menos protagonistas, pero el once será competitivo",
-      "date": "2026-12-14T05:18:09.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/13/6b1e73ebc6c73.jpeg",
-      "slug": "flick-planea-cambios-pero-no-una-revolucion-en-el-estre-gg3ypx",
-      "topic": "equipe",
-      "titleFr": "Flick envisage des changements, mais pas une révolution, pour le premier match du Barça en Coupe",
-      "summaryFr": "Il donnera du temps de jeu aux joueurs moins importants, mais l’équipe alignée sera compétitive."
     },
     {
       "title": "Diablotins : le jeune Jesse Bisiwu, heureux de son transfert au Barça, ne ferme pas la porte au Ghana - RTBF",
@@ -414,7 +401,7 @@
       "image": null,
       "slug": "mercato-barca-a-la-place-de-julian-alvarez-un-buteur-a--az34e1",
       "topic": "mercato",
-      "titleFr": "Mercato Barça : à la place de Julián Álvarez, un buteur à 0 € pour remplacer Robert Lewandowski ? - TOP Mercato",
+      "titleFr": "Mercato Barça : à la place de Julian Alvarez, un buteur à 0 € pour remplacer Robert Lewandowski ? - TOP Mercato",
       "summaryFr": "Mercato Barça : à la place de Julián Álvarez, un buteur à 0 € pour remplacer Robert Lewandowski ? TOP Mercato"
     },
     {
@@ -440,8 +427,8 @@
       "image": null,
       "slug": "fc-barcelone-mercato-julian-alvarez-premiere-recrue-de--5gbykg",
       "topic": "mercato",
-      "titleFr": "Mercato du FC Barcelone : Julian Alvarez, première recrue estivale du Barça ? La réponse forte de l’Atlético - 90Min.com",
-      "summaryFr": "Mercato du FC Barcelone : Julian Alvarez, première recrue estivale du Barça ? La réponse ferme de l'Atlético 90Min.com"
+      "titleFr": "Mercato du FC Barcelone : Julian Álvarez, première recrue estivale du Barça ? La réponse ferme de l'Atlético - 90Min.com",
+      "summaryFr": "Mercato du FC Barcelone : Julian Alvarez, première recrue estivale du Barça ? La réponse forte de l’Atlético 90Min.com"
     },
     {
       "title": "Barça : départs, arrivées, prolongations… Les 9 chantiers qui attendent déjà Deco pour le mercato d’été - TOP Mercato",
@@ -548,6 +535,19 @@
       "summaryFr": "La première recrue du Barça d’Hansi Flick connue barça flick mercato football365.fr"
     },
     {
+      "title": "Accord trouvé avec le Betis pour le transfert d'Abde - FC Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmNtSTdHYlRGRkM1Qml1UjJrWW5tajVLX0RJRmlkVEJENXoxZkRZQm1acG84WUhzSjVjUmJXaTlnQUpOMHgwU0szVXZrLU1nSUpWNGhTcUVsVmxkUlNfSll5RkNONjVEdFFBN2sta3NJcHJ5Mlp6VDJXQkJtaUMwRFZZYnY2bnNVZHQwM1RPajd1UnM4SFAza3pDWV95YTFVRlJsSjBCdTFLS1pTZzlSQVlpOVp0Mmc2WkZDdnRRT1h4aTQ?oc=5",
+      "excerpt": "Accord trouvé avec le Betis pour le transfert d'Abde FC Barcelona",
+      "date": "2023-09-01T07:00:00.000Z",
+      "source": "Google News Mercato",
+      "category": "mercato",
+      "image": null,
+      "slug": "accord-trouve-avec-le-betis-pour-le-transfert-d-abde-fc-9g9cou",
+      "topic": "mercato",
+      "titleFr": "Accord trouvé avec le Betis pour le transfert d'Abde - FC Barcelona",
+      "summaryFr": "Accord trouvé avec le Betis pour le transfert d'Abde FC Barcelona"
+    },
+    {
       "title": "Seven La Masia graduates make FC Barcelona first team debuts - Site officiel du FC Barcelone",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdERmU19OM2pFeENmNHZCVzVMVHN3bHdUalMyenNOa2x3OFZNR2xtLU5abHY4cVd5cVJhQW02VXFVN2Y0NWxkTUFHMjE5NWVhZUZUSGtWb3h5cDNKNGJUcjZDbng1OHk1WllORThkZVVLT3ZUSXlHbUJ2M0kwUy1nbGVxSTM4dy04a2xkNVg5bWtkeVY5NVdjRnFXRXZnejhROXlWT2RFZkVWM0F5RTVUUldoN0pGUUMyaVdfSS1qUnpqQllvQWw3TjRGcmhZSDA?oc=5",
       "excerpt": "Seven La Masia graduates make FC Barcelona first team debuts Site officiel du FC Barcelone",
@@ -557,8 +557,8 @@
       "image": null,
       "slug": "seven-la-masia-graduates-make-fc-barcelona-first-team-d-9ggska",
       "topic": "equipe",
-      "titleFr": "Sept joueurs formés à La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
-      "summaryFr": "Sept diplômés de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
+      "titleFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
+      "summaryFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
     },
     {
       "title": "Barça : Nico González inscrit en équipe première en Liga - Foot Mercato",
