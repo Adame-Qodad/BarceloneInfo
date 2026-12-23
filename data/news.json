@@ -1,6 +1,58 @@
 {
-  "lastUpdated": "2026-12-23T05:31:33.666Z",
+  "lastUpdated": "2026-12-23T13:26:58.029Z",
   "articles": [
+    {
+      "title": "Luis Enrique: \"Tengo una conexión especial con Mourinho, me gusta quienes no tienen miedo a decir las cosas\"",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/23/luis-enrique-conexion-especial-mourinho-me-gusta-quienes-miedo-decir-cosas.html",
+      "excerpt": "El técnico asturiano rechaza regresar al banquillo del Barça y sentarse también en el blanco",
+      "date": "2026-12-23T13:24:16.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2bc9ab3ff36.jpeg",
+      "slug": "luis-enrique-tengo-una-conexion-especial-con-mourinho-m-hmmnbv",
+      "topic": "equipe",
+      "titleFr": "Luis Enrique : « J’ai un lien particulier avec Mourinho, j’aime les gens qui n’ont pas peur de dire les choses »",
+      "summaryFr": "L’entraîneur asturien refuse de revenir sur le banc du Barça et de s’asseoir également sur celui du Real Madrid"
+    },
+    {
+      "title": "Szczeny: \"Probablemente sea mi último año en el Barça\"",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/23/szczeny-probablemente-sea-mi-ultimo-ano-barca.html",
+      "excerpt": "El meta no tiene claro cuándo se retirará de nuevo, pero ve su adiós definifivo ya cerca",
+      "date": "2026-12-23T11:54:43.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2baf48f04e1.jpeg",
+      "slug": "szczeny-probablemente-sea-mi-ultimo-ano-en-el-barca-vb4t2h",
+      "topic": "equipe",
+      "titleFr": "Szczeny : « C’est probablement ma dernière année au Barça »",
+      "summaryFr": "Le coureur ne sait pas exactement quand il prendra sa retraite, mais il sent que son adieu définitif approche."
+    },
+    {
+      "title": "Oficial: Marc Bernal amplía su contrato con el Barça",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/23/oficial-marc-bernal-amplia-contrato-barca.html",
+      "excerpt": "El centrocampista firma hasta 2031",
+      "date": "2026-12-23T11:42:49.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/10/06/6ac4fe87cb9ec.jpeg",
+      "slug": "oficial-marc-bernal-amplia-su-contrato-con-el-barca-hplt8r",
+      "topic": "equipe",
+      "titleFr": "Officiel : Marc Bernal prolonge son contrat avec le Barça",
+      "summaryFr": "Le milieu de terrain signe jusqu’en 2031"
+    },
+    {
+      "title": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
+      "link": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
+      "excerpt": "El medio asegura que están cerca de lograr cosas importantes",
+      "date": "2026-12-23T11:08:41.000Z",
+      "source": "Marca",
+      "category": "equipe",
+      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2baa4f20502.jpeg",
+      "slug": "rodri-vengo-a-dar-un-empujon-que-sirva-para-ganar-la-ch-urbb2z",
+      "topic": "equipe",
+      "titleFr": "Rodri : « Je viens apporter un coup de pouce pour gagner la Ligue des champions qui échappe au Barça »",
+      "summaryFr": "Le média affirme qu’ils sont sur le point de réaliser des choses importantes"
+    },
     {
       "title": "Sin rebajas por Araujo",
       "link": "https://www.marca.com/futbol/barcelona/2026/12/22/rebajas-araujo.html",
@@ -51,7 +103,7 @@
       "slug": "el-barca-un-campeon-de-invierno-muy-solvente-1mj0uj",
       "topic": "equipe",
       "titleFr": "Le Barça, un champion d’hiver très solide",
-      "summaryFr": "La victoire des Blaugrana contre le Real leur permet de confirmer leur première place à l’issue de la phase aller."
+      "summaryFr": "La victoire des Blaugrana contre le Real leur permet de confirmer leur première place à l’issue de la phase aller"
     },
     {
       "title": "Hansi Flick: \"Este Barça es el equipo del que he estado más enamorado en mi carrera\"",
@@ -103,98 +155,7 @@
       "slug": "la-fiscalia-se-querella-contra-el-barca-bartomeu-y-el-h-m8tp61",
       "topic": "equipe",
       "titleFr": "Le parquet porte plainte contre le Barça, Bartomeu et le frère de Messi pour des délits fiscaux présumés",
-      "summaryFr": "Le ministère public enquête sur le versement de commissions liées aux transferts d'Ansu Fati, de Sergiño Dest et d'Ilaix Moriba pour un montant de 2,7 millions d'euros"
-    },
-    {
-      "title": "El desgarrador testimonio de un excanterano del Barça: “Perdí 300.000 euros e intenté suicidarme tres veces”",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/19/desgarrador-testimonio-excanterano-barca-perdi-300-000-euros-e-intente-suicidarme-tres-veces.html",
-      "excerpt": "Juan Carlos, de 43 años, relata cómo su adicción al juego condicionó su carrera deportiva y destrozó su economía y sus relaciones familiares",
-      "date": "2026-12-19T08:09:49.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/19/6b263b3b023c4.jpeg",
-      "slug": "el-desgarrador-testimonio-de-un-excanterano-del-barca-p-yjy2k1",
-      "topic": "equipe",
-      "titleFr": "Le témoignage déchirant d'un ancien joueur du Barça : « J'ai perdu 300 000 euros et j'ai tenté de me suicider trois fois »",
-      "summaryFr": "Juan Carlos, de 43 años, relata cómo su adicción al juego condicionó su carrera deportiva y destrozó su economía y sus relaciones familiares"
-    },
-    {
-      "title": "Barça - Real Sociedad: despedida de récord",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/19/barca-real-sociedad-despedida-record.html",
-      "excerpt": "El bloque de Flick puede encadenar, por primera vez, su victoria número 12",
-      "date": "2026-12-19T06:41:57.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b250214673d2.jpeg",
-      "slug": "barca-real-sociedad-despedida-de-record-rusux1",
-      "topic": "equipe",
-      "titleFr": "Barça - Real Sociedad: despedida de récord",
-      "summaryFr": "Le bloc de Flick peut enchaîner, pour la première fois, sa 12e victoire"
-    },
-    {
-      "title": "Habrá refuerzo del Barça en enero: Lamine Yamal",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/18/habra-refuerzo-barca-enero-lamine-yamal.html",
-      "excerpt": "Flick asegura que está satisfecho con la plantilla y que tampoco forzará ninguna salida",
-      "date": "2026-12-18T18:50:11.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b2544c29ce54.jpeg",
-      "slug": "habra-refuerzo-del-barca-en-enero-lamine-yamal-c3qa0y",
-      "topic": "equipe",
-      "titleFr": "Le Barça aura un renfort en janvier : Lamine Yamal",
-      "summaryFr": "Flick assure qu’il est satisfait de l’effectif et qu’il ne forcera pas non plus aucun départ"
-    },
-    {
-      "title": "Alineaciones confirmadas del Barça - Real Sociedad del partido de LaLiga: Sin sorpresas",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/18/alineaciones-probables-barca-real-sociedad-partido-laliga.html",
-      "excerpt": "Los dos técnicos apostarán por sus onces de gala tras las rotaciones en la Copa",
-      "date": "2026-12-18T16:32:03.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b2505dda6531.jpeg",
-      "slug": "alineaciones-confirmadas-del-barca-real-sociedad-del-pa-tzsj94",
-      "topic": "equipe",
-      "titleFr": "Compositions confirmées du match Barça - Real Sociedad de LaLiga : pas de surprises",
-      "summaryFr": "Les deux entraîneurs miseront sur leurs équipes-types après les rotations effectuées lors de la Coupe"
-    },
-    {
-      "title": "Joan Laporta posa, orgulloso, con todos los entrenadores del Barça",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/18/joan-laporta-posa-orgulloso-todos-entrenadores-barca.html",
-      "excerpt": "Con los siete técnicos profesionales de la entidad culé",
-      "date": "2026-12-18T15:58:42.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/18/6b255784b1bbe.jpeg",
-      "slug": "joan-laporta-posa-orgulloso-con-todos-los-entrenadores--bwvizr",
-      "topic": "equipe",
-      "titleFr": "Joan Laporta pose, fier, avec tous les entraîneurs du Barça",
-      "summaryFr": "Avec les sept techniciens professionnels du club blaugrana"
-    },
-    {
-      "title": "Orian Goren: 'I'm proud to make my first team debut' - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUhXVElkLUJNSk4xdGpBbEN0ekt3UW5jLTRNazVGVzk5N2QzaEZfOVJtWmlJUWd3Uy1YeDFhUjNXSVFlZFVfWlJkSUNLMjNFV0k3LTMxSzA1VU5EelRHU1hsRk5lOEJWYnNiZGhJZjZvOHc3dm0tOUJ2YmpvWENxQWZKTl90Q25aMDhoZVlETG42dFd6Q3JPSXc3dlNUMF9FVDYtLUpOVUxVWjRXbGFuR0lya04tRXNwRnZTck0xVQ?oc=5",
-      "excerpt": "Orian Goren: 'I'm proud to make my first team debut' FC Barcelona",
-      "date": "2026-12-17T19:23:23.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "orian-goren-i-m-proud-to-make-my-first-team-debut-fc-ba-z9n8st",
-      "topic": "equipe",
-      "titleFr": "Orian Goren : « Je suis fier de faire mes débuts en équipe première » - FC Barcelone",
-      "summaryFr": "Orian Goren : « Je suis fier de faire mes débuts en équipe première » du FC Barcelone"
-    },
-    {
-      "title": "Fermín hits ten goals - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUYtWWZ1bDhwa0dQa0k0aDE4UEptZjFnUHFCb3I0Y3R4WUFzY01uZGl6aDFrZkREOE1PYVhORF9DMW01b3QxdFNCc0ZZSmhJWFhJcl9XcHFyWUVTTVlLVEt5TmcxTTFtem5lVi1TZjdtZktvX1c1WVk1dzVQRl92OHhUdTJHejgwWlRyMWVlQk11OFZBRVNKVjJEUXhlVkVJSEZIa2NDVQ?oc=5",
-      "excerpt": "Fermín hits ten goals FC Barcelona",
-      "date": "2026-12-09T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "fermin-hits-ten-goals-fc-barcelona-oe6w6r",
-      "topic": "equipe",
-      "titleFr": "Fermín marque dix buts - FC Barcelone",
-      "summaryFr": "Fermín atteint la barre des dix buts au FC Barcelone"
+      "summaryFr": "Le parquet enquête sur le versement de commissions liées aux transferts d'Ansu Fati, de Sergiño Dest et d'Ilaix Moriba pour un montant de 2,7 millions d'euros."
     },
     {
       "title": "Frimpong ouvert à un transfert vers le FC Barcelon… | Yalla Shoot - YSscores",
@@ -234,6 +195,19 @@
       "topic": "mercato",
       "titleFr": "Le Barça va-t-il regretter son copieux mercato à 175 M€ ? - TOP Mercato",
       "summaryFr": "Le Barça va-t-il regretter son copieux mercato à 175 M€ ? TOP Mercato"
+    },
+    {
+      "title": "Mercato : le Barça sur le point de boucler l'arrivée de Baza - Blaugranas.fr",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3FZUzkxaVM5d1NhdDRvN3FpSnp0Y3FldExwMmlwWWRSMlNrMWdzWm5ZRjlTTU9CUU85VklpOGxtLWZnc25oVHNhZFc1MmJFUzV1b0xLRjFRWThRc0hzdjltYUtsSlpjS2NVcUwzRnFXVi1vNlNSUWhRbEJfZVp6cnoxcThobnZQN1gzV21iQVhiQmFra2tPVlZBakRTUkFtSTBqSg?oc=5",
+      "excerpt": "Mercato : le Barça sur le point de boucler l'arrivée de Baza Blaugranas.fr",
+      "date": "2026-08-27T07:00:00.000Z",
+      "source": "Google News Mercato",
+      "category": "mercato",
+      "image": null,
+      "slug": "mercato-le-barca-sur-le-point-de-boucler-l-arrivee-de-b-fqo5x7",
+      "topic": "mercato",
+      "titleFr": "Mercato : le Barça sur le point de boucler l'arrivée de Baza - Blaugranas.fr",
+      "summaryFr": "Mercato : le Barça sur le point de boucler l'arrivée de Baza Blaugranas.fr"
     },
     {
       "title": "Le plan mercato de Manchester City après le transfert imminent de Rodri au Barça - TOP Mercato",
@@ -366,32 +340,6 @@
       "summaryFr": "Barça : 3 façons de jouer avec la recrue surprise Anthony Gordon TOP Mercato"
     },
     {
-      "title": "Hakimi cash sur son avenir au PSG, le Barça fixé sur le prix de Cucurella, une première offre pour Bastoni… Les 3 infos mercato du jour - TOP Mercato",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWTgyX0t3cTV2VFRjTXZvcE4xTmNJVnE2RlpOLUpZbGUwR21FN1ZIaHd2N05kcDFqYjZrSEVPbFZSd29GUHcxYTZWOEFiOHk4cjZwUkREY01KOFJMeG5YMVZmRkdvdkVJeTFZcm1raVJlZ2NJcHFlSVhUT3JiU3RqUWN3YUl5WTQ3bTdDbnVzN3ZkY1hxeXd1Sy1CNjRKanh0a1k0b1Y3bF94azNhem4yelRFWWFIbmprbUlEeWNHWnEyUVBONllybVJpRVhTTkVuTFNOcHN2LW1pR0FFWnBQTkRRaVNkM2ExdnJ3MkVzRE1jLTB5OHY3MXFGMVk?oc=5",
-      "excerpt": "Hakimi cash sur son avenir au PSG, le Barça fixé sur le prix de Cucurella, une première offre pour Bastoni… Les 3 infos mercato du jour TOP Mercato",
-      "date": "2026-04-04T07:00:00.000Z",
-      "source": "Google News Mercato",
-      "category": "mercato",
-      "image": null,
-      "slug": "hakimi-cash-sur-son-avenir-au-psg-le-barca-fixe-sur-le--509999",
-      "topic": "mercato",
-      "titleFr": "Hakimi cash sur son avenir au PSG, le Barça fixé sur le prix de Cucurella, une première offre pour Bastoni… Les 3 infos mercato du jour - TOP Mercato",
-      "summaryFr": "Hakimi cash sur son avenir au PSG, le Barça fixé sur le prix de Cucurella, une première offre pour Bastoni… Les 3 infos mercato du jour TOP Mercato"
-    },
-    {
-      "title": "Another debutant from La Masia under Hansi Flick - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGF3WWJNMlJWck1vQURCcDUzempPR2R0c3BQWUNxZHNIQUZIY0JOOFJpYmJTZEZ3Z2FxUXljUjZPTG9TNTdZTnNjTHFSVzlRV204ejBoV0p3aU1vazhGY2VLTGVxbkpfdzNodmYwei1XR0l0NUswdEwydmNUUXNub2JhNTd4ZTJtVlhidkxZTUk1dzU1RGJ2X2l5VFVPcVpjLThMcFVERmdPNFdGU1lsc3kxN2k5MDVhbmdOak5IYw?oc=5",
-      "excerpt": "Another debutant from La Masia under Hansi Flick FC Barcelona",
-      "date": "2026-03-11T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "another-debutant-from-la-masia-under-hansi-flick-fc-bar-iwcrdw",
-      "topic": "equipe",
-      "titleFr": "Un autre débutant de La Masia sous Hansi Flick - FC Barcelone",
-      "summaryFr": "Un autre joueur issu de La Masia fait ses débuts sous la direction de Hansi Flick au FC Barcelone"
-    },
-    {
       "title": "Barça : départs, arrivées, prolongations… Les 9 chantiers qui attendent déjà Deco pour le mercato d’été - TOP Mercato",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa1lPZDc3cUVYZV9Cb09uUGNqXzhIbzJrMVdoS3FuMFBnM1BIa21reDJUSkVlck5rOTZnVmFzZXRjLTI0aDRoVEZpMjNGbElnbkxSN2ZFZS1URFdoR1dDOXRRT3dMSkJLWjhyVURydnZlWEZMb3dnS2RQRUVXNUFzX2s3Q245V1RIUlExS244NW8zTXdENHRSc29NZkl3c0ticGlhcktRU2poeDgxcGxPNE9lLTY2aDhzUHZSQUJfaDNjVXVzdmRvWHdDeFQ?oc=5",
       "excerpt": "Barça : départs, arrivées, prolongations… Les 9 chantiers qui attendent déjà Deco pour le mercato d’été TOP Mercato",
@@ -444,32 +392,6 @@
       "summaryFr": "Mercato Barça : déjà un accord pour l’arrivée d’une pépite contre 25 M€ TOP Mercato"
     },
     {
-      "title": "Oriol Romeu quitte le Barça - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMldwNVFyUmtXQUxEbTQxUldYdjFBa2FuSHZvWTU5YVVFemx4TEtEQ09XNi1MVHhrY3ZXeUtQVGptU243VFlKY1lyTzRaSVBjQUFSN09FQ21hUVBpZTBuWTcyQVJVUmhLeWNwQU9NSTFlbnpKczI1OGF2YjdidzdCUkpB?oc=5",
-      "excerpt": "Oriol Romeu quitte le Barça Foot Mercato",
-      "date": "2025-09-05T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "oriol-romeu-quitte-le-barca-foot-mercato-dmb4rc",
-      "topic": "mercato",
-      "titleFr": "Oriol Romeu quitte le Barça - Foot Mercato",
-      "summaryFr": "Oriol Romeu quitte le Barça Foot Mercato"
-    },
-    {
-      "title": "Marcus Rashford the first Englishman for 40 years - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaGloM1ktc2NTQzl2eG52ZXB6ZDktSWRLVnh3YUVPOTJva2Z4OXBqVzZLUS0xemd3MVZ0TFFhNHFodUZmVnF2SkIzUjdRVGtTbXNrRkJ3cGJKa0RyclE2ejFIQm1VbzJrT2stZzhFVVI4bUhiTkRsNTZIUUZMOHpSZEJaUXBsYkN0LVNHemhJV1Q3WFJWOFBHdDJUeFRIMFZIVmVWWlFnTnZ6WWJpVmcyTGxHZjRCaDZaRGxZQVNpYzM?oc=5",
-      "excerpt": "Marcus Rashford the first Englishman for 40 years FC Barcelona",
-      "date": "2025-07-24T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "marcus-rashford-the-first-englishman-for-40-years-fc-ba-1bt0t",
-      "topic": "equipe",
-      "titleFr": "Marcus Rashford, le premier Anglais depuis 40 ans - FC Barcelone",
-      "summaryFr": "Marcus Rashford, le premier Anglais depuis 40 ans au FC Barcelone"
-    },
-    {
       "title": "Accord trouvé pour le transfert de Vitor Roque - FC Barcelona",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaHVVQkVfejRXZVFfQ1VWWHFXRFlaX1ZuZy10Yk4zWkJmOWJEYThRQXNRM002clBuVmI2SndjZW9taXhBQXRMU2kteDNkbmJQeFpTYWhqNWhRQjVHN29SaXJReXcyMmQ2UFNtbWNPWUtSZDVrQ2thNWVpdndoTF9sb2VKRmxsdDJjYkJiQ2VSTjJyYzBZTmg3M1NhYXFISms4Q1pKMVppRVQ4VjQ1QXJGXzUzMU5IQXpuSDl6bA?oc=5",
       "excerpt": "Accord trouvé pour le transfert de Vitor Roque FC Barcelona",
@@ -481,58 +403,6 @@
       "topic": "mercato",
       "titleFr": "Accord trouvé pour le transfert de Vitor Roque - FC Barcelona",
       "summaryFr": "Accord trouvé pour le transfert de Vitor Roque FC Barcelona"
-    },
-    {
-      "title": "Exclusive interview Pau Cubarsí - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHFiZFJQcEVheW12VFJLV1J1bzNDdzNnblJVdTc0aHhsSWV5Z0NfbmlqdnJzOUtjUVBVcGVTc05XM0tsYktLTmpHYk5YZUxPNWdxbEQwd3R5NVRmbXRyM2xVY3BhQ09uanI0N2dqT3N5TW9uM3hmMmxNV3AwT1VDVEdSVGhFYjZLMDF0LU9rc0RtSmwyRlA0bnlDZzlDZ3ZQckZtY3VqQUU?oc=5",
-      "excerpt": "Exclusive interview Pau Cubarsí FC Barcelona",
-      "date": "2025-01-22T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "exclusive-interview-pau-cubarsi-fc-barcelona-r8cq6m",
-      "topic": "equipe",
-      "titleFr": "Interview exclusive de Pau Cubarsí - FC Barcelone",
-      "summaryFr": "Interview exclusive de Pau Cubarsí, FC Barcelone"
-    },
-    {
-      "title": "Pau Cubarsí, a year on from his debut for FC Barcelona - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTUVWY1pJam9ZUVhPdUVCRjZaczZQUlBPeXVIaFQ2c2xoLTdONXE0MG11bG44YVR0MnVuWHJ5ZzhJdlVMOUdld3piRUNQVnJyOE00Q1hkTU9MUHY5Vy0yeUNWS2xUdTZhenNVdXVrRGNTclRtVEszY0hHeFd1ZHNMbWE2YkV4aUUtcVNZazZIZ1VKaTBlNkc0RllnakNXaVl4NDBWa1pxTTVQOTBNcTA1a0pCSmNGalEtSXpQR0FEVUQyWDVLRWc?oc=5",
-      "excerpt": "Pau Cubarsí, a year on from his debut for FC Barcelona FC Barcelona",
-      "date": "2025-01-18T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "pau-cubarsi-a-year-on-from-his-debut-for-fc-barcelona-f-5oth2v",
-      "topic": "equipe",
-      "titleFr": "Pau Cubarsí, un an après ses débuts au FC Barcelone - FC Barcelone",
-      "summaryFr": "Pau Cubarsí, un an après ses débuts au FC Barcelone FC Barcelone"
-    },
-    {
-      "title": "Lamine Yamal: Episode II - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLTJYT1hmbXZ3TGI3a1hKanEtQlZ0YUcwbFZaa3JNT1JuR0I2UF9KZjJhU0ZJdXBfcE95UlRrR0JpVTllOHlRdFBtQ1pjMW01a0JsQ2RqbWE1YTktWHd6Ui1ONVk0SzF0S0ZjMC1LaDJHVUxlZHBZUFUzV29hNlpVeXRYX3dvNnhGY3hvTFZiSGVxR2I4UEVETVlGc3JUUQ?oc=5",
-      "excerpt": "Lamine Yamal: Episode II FC Barcelona",
-      "date": "2024-09-08T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "lamine-yamal-episode-ii-fc-barcelona-w45lsx",
-      "topic": "equipe",
-      "titleFr": "Lamine Yamal : Épisode II - FC Barcelone",
-      "summaryFr": "Lamine Yamal : Épisode II FC Barcelone"
-    },
-    {
-      "title": "Fermín López, making the most of his opportunities - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZTZEODcwbFp3U0FCMzNlcXp5cUphRWV1b3pVQzE5aVhqOTNmbWhGcFc4QkczR0NwdDBHaVZ5LXpWQU5sa19pb0NXWVlvN2Z0Vy1NZGpvM1A1ZGV4S3dUcjRSOEdrVVJYd3MzU2k4X3dkdWJIQXptYmF6MHo0bXNIWTNjbThMUHBJM2YxamdDQXBmS0ZzNGd4WjdxeW4yOXBLanZNNlkzLVg1MTVqc0RtVnRPRWVST1BySzlSWXR4akZ2WHYybXJubUNPc2V2LWF6MGphd2oyUk5vUQ?oc=5",
-      "excerpt": "Fermín López, making the most of his opportunities FC Barcelona",
-      "date": "2024-05-01T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "fermin-lopez-making-the-most-of-his-opportunities-fc-ba-hzet7y",
-      "topic": "equipe",
-      "titleFr": "Fermín López, qui profite au maximum de ses opportunités - FC Barcelone",
-      "summaryFr": "Fermín López, qui profite au maximum de ses opportunités au FC Barcelone"
     },
     {
       "title": "Accord trouvé avec le Betis pour le transfert d'Abde - FC Barcelona",
@@ -548,32 +418,6 @@
       "summaryFr": "Accord trouvé avec le Betis pour le transfert d'Abde FC Barcelona"
     },
     {
-      "title": "Fermín López makes official first team debut - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3dzZXJmV3ZvVEVZdm1ya2tNb09FMUJnY2dhYVYteVpWVGNGdnlaaGZWTEJyVXpNWGw3bHZURjNsZUFJcjN6MTlaQmpjRm5mS1R6ekRTMWNQRWVOTjdMcUVjQ2YtaUNwTnRpVnVIaDRuRDBlbXlGYmZISVNVVV9ZemY2dlJHZ0d5VUFkN09DSkl6a2RqNk5qYjh6R2ktbDFWdktqaWVNR1lRUERMaDFmLS1NYUJKbjdqd0E?oc=5",
-      "excerpt": "Fermín López makes official first team debut FC Barcelona",
-      "date": "2023-08-27T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "fermin-lopez-makes-official-first-team-debut-fc-barcelo-2dro7f",
-      "topic": "equipe",
-      "titleFr": "Fermín López fait ses débuts officiels en équipe première – FC Barcelone",
-      "summaryFr": "Fermín López fait ses débuts officiels en équipe première du FC Barcelone"
-    },
-    {
-      "title": "Seven La Masia graduates make FC Barcelona first team debuts - Site officiel du FC Barcelone",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdERmU19OM2pFeENmNHZCVzVMVHN3bHdUalMyenNOa2x3OFZNR2xtLU5abHY4cVd5cVJhQW02VXFVN2Y0NWxkTUFHMjE5NWVhZUZUSGtWb3h5cDNKNGJUcjZDbng1OHk1WllORThkZVVLT3ZUSXlHbUJ2M0kwUy1nbGVxSTM4dy04a2xkNVg5bWtkeVY5NVdjRnFXRXZnejhROXlWT2RFZkVWM0F5RTVUUldoN0pGUUMyaVdfSS1qUnpqQllvQWw3TjRGcmhZSDA?oc=5",
-      "excerpt": "Seven La Masia graduates make FC Barcelona first team debuts Site officiel du FC Barcelone",
-      "date": "2023-06-07T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "seven-la-masia-graduates-make-fc-barcelona-first-team-d-9ggska",
-      "topic": "equipe",
-      "titleFr": "Sept jeunes de La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
-      "summaryFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
-    },
-    {
       "title": "Début d'accord pour le transfert de Raphinha - FC Barcelona",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY19DbjVkb2RwWGVUd1hqTzNGazJBdkpnTjJHbjFlakd4Z204UXZENWgwVnlYSjVIWWJuVFVSLVdjdk9KSEttem1Hajc5ZlBRRW03czllV19ZTkl0ZDVJNUx2Vzl6U1hpN0dxT3VpYlBhTGItU1gtNFdGX0RFVklQRGNycG1pTGpicmdvTDlzYUFGVHBxa0l2MTVxQVl5TEdUTE0teWltVUFaZVYyLVZwMUZoNUI5Ml9F?oc=5",
       "excerpt": "Début d'accord pour le transfert de Raphinha FC Barcelona",
@@ -585,71 +429,6 @@
       "topic": "mercato",
       "titleFr": "Début d'accord pour le transfert de Raphinha - FC Barcelona",
       "summaryFr": "Début d'accord pour le transfert de Raphinha FC Barcelona"
-    },
-    {
-      "title": "Barça : Nico González inscrit en équipe première en Liga - Foot Mercato",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdnlnZ01CQm1kckV6UThqVmdMX1B5blpUYmpMbEQwNXJGUVlkdTBlZ1dlRWRmVVoxT1ZKWGNBWnN4c0QwSzNVdHBmTUhRcGlQQ0tUVDZGd2V6NnVaeEZoMi1pVDYxOWFINkNjQldqdWJMam1Hc0c0dlBYVEsxNy1FTEhJYmdTaDFwX2dZWmZ6S2Y2VHVMVXUwMWd1N2pHSGRaaGozVV9B?oc=5",
-      "excerpt": "Barça : Nico González inscrit en équipe première en Liga Foot Mercato",
-      "date": "2022-01-20T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "barca-nico-gonzalez-inscrit-en-equipe-premiere-en-liga--k5ocxi",
-      "topic": "mercato",
-      "titleFr": "Barça : Nico González inscrit en équipe première en Liga - Foot Mercato",
-      "summaryFr": "Barça : Nico González inscrit en équipe première en Liga Foot Mercato"
-    },
-    {
-      "title": "First team collects Barça Players Award 2020 - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSkdUYW5iQkxubTBkYlhkbjBLWGcxX2FmTms4MmRKbXlyR09zZUV6Y1FHbDVXSEZtSFdZclZmRV9SQkE4Vk1aaTdiN1FZd2pRMkV0NWdvajJqS1JPTmxjVUx4cDVicUZSTjNXWmFoLUp3azNlUnZZcnptYmZuT09ucEhNRVUxVlVrZVQtZDMyMDlEQVVBai1icTdmVkJ2WFVCYUYzb0VOU0Jva2NyQTJrOHpUekx3MkNWQ2ZyaWlaRXliY0d0MzJudWhOb3V5WXUyazJ3?oc=5",
-      "excerpt": "First team collects Barça Players Award 2020 FC Barcelona",
-      "date": "2021-12-02T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "first-team-collects-barca-players-award-2020-fc-barcelo-uiwf2t",
-      "topic": "equipe",
-      "titleFr": "First team collects Barça Players Award 2020 - FC Barcelona",
-      "summaryFr": "First team collects Barça Players Award 2020 FC Barcelona"
-    },
-    {
-      "title": "The new first team dressing room at Camp Nou - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oRzdnWGtqX1k4RHZWMHBldV9rblhGN1R3ZzJMSlFmbTV2Nkc2eHFFbnQ0REhQVkpxNy1nSFBpUTZIcmg4MWdxVE5TWkJEY3c3V1k2ZEh0TXlrVVdIblA2ZlhqVUVGVGZ0WEZ5enpHQUR5VmJaNE5Z?oc=5",
-      "excerpt": "The new first team dressing room at Camp Nou FC Barcelona",
-      "date": "2020-09-17T23:02:30.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "the-new-first-team-dressing-room-at-camp-nou-fc-barcelo-3b4svk",
-      "topic": "equipe",
-      "titleFr": "Le nouveau vestiaire de l'équipe première au Camp Nou - FC Barcelone",
-      "summaryFr": "Le nouveau vestiaire de l'équipe première au Camp Nou du FC Barcelone"
-    },
-    {
-      "title": "Quique Setién's presentation as the new coach of FC Barcelona, as it happened - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUVR2elBpMmVmdVFsbXhzTHNVczJMQUpaVDhXWGlZSkhlMXJ1Ym5ibXFQWkJPNlh5ZzA5NHlVMkkzaHNJZjJXakR0LXZTM0VnNjVIbkZWZFpockcwRW1zc3NKMmttekczQ1AyTGVYRW5kVDE2UGo3MXptU2lEWUdQanFUQlF6d3U1em52eV94U1RBNGQ3cjdXRFRwcmNDaGRHU0Qxd0N1WGFTRnR5NmdLX0xKT2N3T3pXQVdlM2VuUUJQTlR5d1BtUEtkVVVxc0hLUE1hb1liamRzTFU4cThUU00zODlLYlNqZzM5cHB3?oc=5",
-      "excerpt": "Quique Setién's presentation as the new coach of FC Barcelona, as it happened FC Barcelona",
-      "date": "2020-01-14T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "quique-setien-s-presentation-as-the-new-coach-of-fc-bar-bku0bd",
-      "topic": "equipe",
-      "titleFr": "La présentation de Quique Setién en tant que nouvel entraîneur du FC Barcelone, telle qu'elle s'est déroulée - FC Barcelone",
-      "summaryFr": "Présentation de Quique Setién en tant que nouvel entraîneur du FC Barcelone, telle qu'elle s'est déroulée FC Barcelone"
-    },
-    {
-      "title": "Ansu Fati debuts with the first team - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3lrYUpuUGQzbGdUV0dRNng4SF9fS3MzdXJVQ2M5MmNCamNwMzlTMjlDRGxIdkVsbTZsTDFnaGt2dkNjRGNrOTRVVm1paVNtZGJCVXprWU9oS0dIemljbUd4RnluYkh0ZGlSRHNETXpYOThLV0ZtRURIb1BFRVozMUh5NXRHOUM3LXk4b3djc1Y5TnpsV3hjT1NBSjZzdnVGNVVYZXZvUQ?oc=5",
-      "excerpt": "Ansu Fati debuts with the first team FC Barcelona",
-      "date": "2019-08-25T07:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "ansu-fati-debuts-with-the-first-team-fc-barcelona-cdj6ig",
-      "topic": "equipe",
-      "titleFr": "Ansu Fati fait ses débuts avec l'équipe première – FC Barcelone",
-      "summaryFr": "Ansu Fati fait ses débuts avec l'équipe première du FC Barcelone"
     }
   ]
 }
