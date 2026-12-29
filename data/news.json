@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T01:38:42.456Z",
+  "lastUpdated": "2026-12-29T14:47:58.723Z",
   "articles": [
     {
       "title": "Flick no mira el DNI",
@@ -12,7 +12,7 @@
       "slug": "flick-no-mira-el-dni-zazkmd",
       "topic": "equipe",
       "titleFr": "Flick ne regarde pas la carte d’identité",
-      "summaryFr": "Il a fait débuter 16 jeunes de La Masia avec le Barça"
+      "summaryFr": "Il a fait débuter 16 jeunes issus de La Masia avec le Barça"
     },
     {
       "title": "\"Balde se va a quedar en el Barça\"",
@@ -37,7 +37,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/27/i8QIs1hCIu9ZN4fko.jpeg",
       "slug": "el-barca-elige-sus-5-mejores-momentos-de-2026-el-show-d-kw3lgi",
       "topic": "mercato",
-      "titleFr": "Le Barça choisit ses 5 meilleurs moments de 2024 : le spectacle de Szczesny, le transfert de Rodri...",
+      "titleFr": "Le Barça choisit ses 5 meilleurs moments de 2026 : le spectacle de Szczesny, le transfert de Rodri...",
       "summaryFr": ""
     },
     {
@@ -50,7 +50,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/26/6b2fc2fa1f721.jpeg",
       "slug": "marotta-el-barca-fue-respetuoso-y-lautaro-no-siguio-ade-p66gq2",
       "topic": "equipe",
-      "titleFr": "Marotta : « Le Barça a fait preuve de respect et Lautaro n’a pas poursuivi les discussions »",
+      "titleFr": "Marotta : « Le Barça a fait preuve de respect et Lautaro n'a pas poursuivi les discussions »",
       "summaryFr": "Le président de l’Inter a fait le bilan de l’année sur Sky Sports"
     },
     {
@@ -64,7 +64,7 @@
       "slug": "raphinha-ante-un-regreso-historico-con-el-barca-12boam",
       "topic": "equipe",
       "titleFr": "Raphinha, face à un retour historique avec le Barça",
-      "summaryFr": "Il disputera son 200e match lors du derby et au meilleur de sa forme : il a marqué 29 buts, dont 24 en Liga."
+      "summaryFr": "Il disputera son 200e match lors du derby et au meilleur moment : il a marqué 29 buts, dont 24 en Liga."
     },
     {
       "title": "El Barça más rico de su historia sigue con la balanza en negativo",
@@ -76,7 +76,7 @@
       "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/10/6b1a9c56801a8.jpeg",
       "slug": "el-barca-mas-rico-de-su-historia-sigue-con-la-balanza-e-heakhz",
       "topic": "equipe",
-      "titleFr": "Le Barça le plus riche de son histoire continue d’afficher un solde négatif",
+      "titleFr": "Le Barça le plus riche de son histoire reste en déficit",
       "summaryFr": "Le chiffre d’affaires augmente de 10 % et dépasse pour la première fois le milliard, bien que l’exercice se clôture avec 18 millions de pertes"
     },
     {
@@ -130,45 +130,6 @@
       "topic": "equipe",
       "titleFr": "Officiel : Marc Bernal prolonge son contrat avec le Barça",
       "summaryFr": "Le milieu de terrain signe jusqu’en 2031"
-    },
-    {
-      "title": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html",
-      "excerpt": "El medio asegura que están cerca de lograr cosas importantes",
-      "date": "2026-12-23T11:08:41.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/23/6b2baa4f20502.jpeg",
-      "slug": "rodri-vengo-a-dar-un-empujon-que-sirva-para-ganar-la-ch-urbb2z",
-      "topic": "equipe",
-      "titleFr": "Rodri : « Je viens donner un coup de pouce pour gagner la Ligue des champions qui résiste au Barça »",
-      "summaryFr": "Le média affirme qu’ils sont sur le point de réaliser des choses importantes"
-    },
-    {
-      "title": "Sin rebajas por Araujo",
-      "link": "https://www.marca.com/futbol/barcelona/2026/12/22/rebajas-araujo.html",
-      "excerpt": "El Barça se mantiene firme en el precio de la opción de compra del uruguayo",
-      "date": "2026-12-22T17:40:29.000Z",
-      "source": "Marca",
-      "category": "equipe",
-      "image": "https://objetos-xlk.estaticos-marca.com/files/og_thumbnail/uploads/2026/12/22/6b2a9c4f0d837.jpeg",
-      "slug": "sin-rebajas-por-araujo-qtr0pd",
-      "topic": "mercato",
-      "titleFr": "Pas de rabais pour Araujo",
-      "summaryFr": "Le Barça reste ferme sur le prix de l’option d’achat de l’Uruguayen"
-    },
-    {
-      "title": "Fermín hits ten goals - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYUYtWWZ1bDhwa0dQa0k0aDE4UEptZjFnUHFCb3I0Y3R4WUFzY01uZGl6aDFrZkREOE1PYVhORF9DMW01b3QxdFNCc0ZZSmhJWFhJcl9XcHFyWUVTTVlLVEt5TmcxTTFtem5lVi1TZjdtZktvX1c1WVk1dzVQRl92OHhUdTJHejgwWlRyMWVlQk11OFZBRVNKVjJEUXhlVkVJSEZIa2NDVQ?oc=5",
-      "excerpt": "Fermín hits ten goals FC Barcelona",
-      "date": "2026-12-09T08:00:00.000Z",
-      "source": "Google News",
-      "category": "equipe",
-      "image": null,
-      "slug": "fermin-hits-ten-goals-fc-barcelona-oe6w6r",
-      "topic": "equipe",
-      "titleFr": "Fermín atteint la barre des dix buts - FC Barcelone",
-      "summaryFr": "Fermín atteint la barre des dix buts au FC Barcelone"
     },
     {
       "title": "Frimpong ouvert à un transfert vers le FC Barcelon… | Yalla Shoot - YSscores",
@@ -522,6 +483,19 @@
       "summaryFr": "Lamine Yamal : Épisode II FC Barcelone"
     },
     {
+      "title": "La première recrue du Barça d'Hansi Flick connue barça flick mercato - Football365",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNTdmY05KMktJamJXSlZ6UXN6eDQwbGdKWXJLZUVNbjllTkUzUmNuaE9FelhIT2RxM0FLU0xrVmp5RGRYNEpkZVo3Y3c5NUJHaGhWRDVjOVl1REZGODQzX3NDYVZQOEE5UE9POVRqT3FPTkZLckltd3hyRHpMYXBTTWZpY1ZDQ19jS1pWZ2FfYl9hN1F3UWdNaTN0ams?oc=5",
+      "excerpt": "La première recrue du Barça d'Hansi Flick connue barça flick mercato Football365",
+      "date": "2024-05-25T07:00:00.000Z",
+      "source": "Google News Mercato",
+      "category": "mercato",
+      "image": null,
+      "slug": "la-premiere-recrue-du-barca-d-hansi-flick-connue-barca--kgzpkp",
+      "topic": "mercato",
+      "titleFr": "La première recrue du Barça d’Hansi Flick connue Barça Flick mercato - Football365",
+      "summaryFr": "La première recrue du Barça d’Hansi Flick connue barça flick mercato Football365"
+    },
+    {
       "title": "Fermín López, making the most of his opportunities - FC Barcelona",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZTZEODcwbFp3U0FCMzNlcXp5cUphRWV1b3pVQzE5aVhqOTNmbWhGcFc4QkczR0NwdDBHaVZ5LXpWQU5sa19pb0NXWVlvN2Z0Vy1NZGpvM1A1ZGV4S3dUcjRSOEdrVVJYd3MzU2k4X3dkdWJIQXptYmF6MHo0bXNIWTNjbThMUHBJM2YxamdDQXBmS0ZzNGd4WjdxeW4yOXBLanZNNlkzLVg1MTVqc0RtVnRPRWVST1BySzlSWXR4akZ2WHYybXJubUNPc2V2LWF6MGphd2oyUk5vUQ?oc=5",
       "excerpt": "Fermín López, making the most of his opportunities FC Barcelona",
@@ -571,7 +545,7 @@
       "slug": "seven-la-masia-graduates-make-fc-barcelona-first-team-d-9ggska",
       "topic": "equipe",
       "titleFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone - Site officiel du FC Barcelone",
-      "summaryFr": "Sept diplômés de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
+      "summaryFr": "Sept jeunes issus de La Masia font leurs débuts en équipe première du FC Barcelone Site officiel du FC Barcelone"
     },
     {
       "title": "Début d'accord pour le transfert de Raphinha - FC Barcelona",
@@ -639,17 +613,43 @@
       "summaryFr": "Le nouveau vestiaire de l'équipe première au Camp Nou du FC Barcelone"
     },
     {
-      "title": "Quique Setién's presentation as the new coach of FC Barcelona, as it happened - FC Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQUVR2elBpMmVmdVFsbXhzTHNVczJMQUpaVDhXWGlZSkhlMXJ1Ym5ibXFQWkJPNlh5ZzA5NHlVMkkzaHNJZjJXakR0LXZTM0VnNjVIbkZWZFpockcwRW1zc3NKMmttekczQ1AyTGVYRW5kVDE2UGo3MXptU2lEWUdQanFUQlF6d3U1em52eV94U1RBNGQ3cjdXRFRwcmNDaGRHU0Qxd0N1WGFTRnR5NmdLX0xKT2N3T3pXQVdlM2VuUUJQTlR5d1BtUEtkVVVxc0hLUE1hb1liamRzTFU4cThUU00zODlLYlNqZzM5cHB3?oc=5",
-      "excerpt": "Quique Setién's presentation as the new coach of FC Barcelona, as it happened FC Barcelona",
-      "date": "2020-01-14T08:00:00.000Z",
+      "title": "Ansu Fati debuts with the first team - FC Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3lrYUpuUGQzbGdUV0dRNng4SF9fS3MzdXJVQ2M5MmNCamNwMzlTMjlDRGxIdkVsbTZsTDFnaGt2dkNjRGNrOTRVVm1paVNtZGJCVXprWU9oS0dIemljbUd4RnluYkh0ZGlSRHNETXpYOThLV0ZtRURIb1BFRVozMUh5NXRHOUM3LXk4b3djc1Y5TnpsV3hjT1NBSjZzdnVGNVVYZXZvUQ?oc=5",
+      "excerpt": "Ansu Fati debuts with the first team FC Barcelona",
+      "date": "2019-08-25T07:00:00.000Z",
       "source": "Google News",
       "category": "equipe",
       "image": null,
-      "slug": "quique-setien-s-presentation-as-the-new-coach-of-fc-bar-bku0bd",
+      "slug": "ansu-fati-debuts-with-the-first-team-fc-barcelona-cdj6ig",
       "topic": "equipe",
-      "titleFr": "La présentation de Quique Setién en tant que nouvel entraîneur du FC Barcelone, telle qu'elle s'est déroulée - FC Barcelone",
-      "summaryFr": "Présentation de Quique Setién en tant que nouvel entraîneur du FC Barcelone, telle qu'elle s'est déroulée FC Barcelone"
+      "titleFr": "Ansu Fati fait ses débuts avec l'équipe première – FC Barcelone",
+      "summaryFr": "Ansu Fati fait ses débuts avec l'équipe première du FC Barcelone"
+    },
+    {
+      "title": "Bartomeu visits first team workout - FC Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFVYVFUzblBCcnp3c3MzMG1sMFoxVXZBWW1uTmtBYnotQXZXS05ObUdJclF5a0xIbV9Odm9kdVhyU1pZd1Y3d0RtSjJlV2tWbXRXSUlnQ2JicFdlZHJQWVpTWUJHY0Q5LWhhejQ1cmU4bG5oNjdXalhSYjNJMGtKNzdTeW1pZVE4U2Z1X0c4cVVrOW1TZFV1UmlobC00VDA2UWdmYQ?oc=5",
+      "excerpt": "Bartomeu visits first team workout FC Barcelona",
+      "date": "2019-07-17T07:00:00.000Z",
+      "source": "Google News",
+      "category": "equipe",
+      "image": null,
+      "slug": "bartomeu-visits-first-team-workout-fc-barcelona-t21p0i",
+      "topic": "equipe",
+      "titleFr": "Bartomeu assiste à l'entraînement de l'équipe première - FC Barcelone",
+      "summaryFr": "Bartomeu assiste à l'entraînement de l'équipe première du FC Barcelone"
+    },
+    {
+      "title": "Carles Pérez makes first team debut - FC Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdC1BaUxBVDZ3YnRoMTMycmRkSXpHU1VXT3dVeFB3NWp4VXlYQVBaR3RRS2RBNlJIQ3A3T2lvaE10Q1FfdDViRVR2cXZ4eDlTdlI0LXduN3ZxZlZzczBtZzh6c3didjRjUHdGRjlfMnZHcjhMcFFLaW1ybjRQZG5sczdiN1Q5LTZEc21vRUdDU3Aza09QVC1ES0JyODBJOVlPZWI5cQ?oc=5",
+      "excerpt": "Carles Pérez makes first team debut FC Barcelona",
+      "date": "2019-05-19T07:00:00.000Z",
+      "source": "Google News",
+      "category": "equipe",
+      "image": null,
+      "slug": "carles-perez-makes-first-team-debut-fc-barcelona-pb4uok",
+      "topic": "equipe",
+      "titleFr": "Carles Pérez fait ses débuts en équipe première – FC Barcelone",
+      "summaryFr": "Carles Pérez fait ses débuts en équipe première du FC Barcelone"
     }
   ]
 }
